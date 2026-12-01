@@ -8,6 +8,8 @@
 - Before opening or updating a PR, check the diff against main contains only the intended change.
 - You may force-push `claude/*` branches, with --force-with-lease, and only those. Never force-push main.
 - After pushing a branch, open a PR for it without asking for further approval.
+- Use the PR template from the `orderswift/.github` repo when opening a PR:
+  <https://github.com/orderswift/.github/blob/main/pull_request_template.md>
 - Once a PR is open, watch it and fix any test failures as far as you can, without asking for
   further approval. If you can't fix a failure, say so.
 - Never merge a PR (or enable auto-merge) without explicit approval.
