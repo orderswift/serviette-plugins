@@ -17,7 +17,9 @@
         "collection",
         "ordering",
         "uk"
-      ]
+      ],
+      "repository": "https://github.com/orderswift/serviette-plugins",
+      "category": "food-and-drink"
     }
   ],
   "description": "Serviette plugins: order food to collect from independent restaurants, from a conversation."
