@@ -8,7 +8,16 @@
     {
       "name": "serviette",
       "source": "./claude",
-      "description": "Order food to collect from independent restaurants, from a conversation."
+      "description": "Order food to collect from independent restaurants, from a conversation.",
+      "homepage": "https://withserviette.com",
+      "keywords": [
+        "takeaway",
+        "food",
+        "restaurants",
+        "collection",
+        "ordering",
+        "uk"
+      ]
     }
   ],
   "description": "Serviette plugins: order food to collect from independent restaurants, from a conversation."

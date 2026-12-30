@@ -20,7 +20,7 @@ In Claude Code, add the marketplace and install:
 
 ## Data and privacy
 
-Everything goes to `agent.withserviette.com`, and nowhere else. What is sent: the postcode, location, cuisine or restaurant name you ask for; the items and collection time you choose; and, for saved orders only, your email address. You never give card details to Claude: you enter your name, contact details and card yourself on the Serviette payment page (on `agent.withserviette.com`), which is handled by Stripe. Serviette's privacy policy is at https://withserviette.com/privacy and its terms are at https://withserviette.com/terms.
+Everything goes to `agent.withserviette.com`, and nowhere else. What is sent: the postcode, location, cuisine or restaurant name you ask for; the items and collection time you choose; and, for saved orders only, your email address. You never give card details to Claude: you enter your name, contact details and card yourself on the Serviette payment page (on `agent.withserviette.com`), which is handled by Stripe. Serviette's privacy policy is at https://withserviette.com/privacy and its terms are at https://withserviette.com/terms. For help, use https://withserviette.com/support.
 
 The plugin contains no scripts, hooks or binaries, and no credentials.
 
