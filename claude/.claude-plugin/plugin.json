@@ -7,6 +7,17 @@
     "name": "Serviette",
     "url": "https://withserviette.com"
   },
+  "homepage": "https://withserviette.com",
   "license": "MIT",
-  "privacyPolicyUrl": "https://withserviette.com/privacy"
+  "keywords": [
+    "takeaway",
+    "food",
+    "restaurants",
+    "collection",
+    "ordering",
+    "uk"
+  ],
+  "privacyPolicyUrl": "https://withserviette.com/privacy",
+  "termsOfServiceUrl": "https://withserviette.com/terms",
+  "supportUrl": "https://withserviette.com/support"
 }
