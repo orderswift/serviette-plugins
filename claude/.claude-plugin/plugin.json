@@ -8,6 +8,7 @@
     "url": "https://withserviette.com"
   },
   "homepage": "https://withserviette.com",
+  "repository": "https://github.com/orderswift/serviette-plugins",
   "license": "MIT",
   "keywords": [
     "takeaway",
