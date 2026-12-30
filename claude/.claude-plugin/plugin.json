@@ -18,6 +18,8 @@
     "ordering",
     "uk"
   ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://withserviette.com/for-agents/tools",
   "privacyPolicyUrl": "https://withserviette.com/privacy",
   "termsOfServiceUrl": "https://withserviette.com/terms",
   "supportUrl": "https://withserviette.com/support"
